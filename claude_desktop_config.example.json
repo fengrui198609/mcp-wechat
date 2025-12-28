@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "wechat": {
+      "command": "node",
+      "args": ["E:/yw/agiatme/mcpwechat/dist/index.js"]
+    }
+  }
+}

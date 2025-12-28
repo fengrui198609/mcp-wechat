@@ -1,0 +1,39 @@
+{
+  "name": "mcp-wechat",
+  "version": "1.0.0",
+  "description": "MCP Server for WeChat automation via WeChatFerry",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "mcp-wechat": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "start": "node dist/index.js",
+    "inspector": "npx @modelcontextprotocol/inspector node dist/index.js"
+  },
+  "keywords": [
+    "mcp",
+    "wechat",
+    "wechatferry",
+    "ai",
+    "chatbot",
+    "automation"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "@wechatferry/core": "^0.0.26",
+    "file-box": "^1.4.15",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
